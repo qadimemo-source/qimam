@@ -1,0 +1,2065 @@
+{
+ "Dry_Ground": {
+  "mode": "uv",
+  "color": [
+   0.1792,
+   0.1348,
+   0.0884
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 0.8,
+  "transmission": 0.0,
+  "tint": [
+   0.78,
+   0.7,
+   0.62
+  ],
+  "uv_scale": [
+   0.2,
+   0.2
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Porcelain_60x120": {
+  "mode": "procedural",
+  "color": [
+   0.7,
+   0.64,
+   0.55
+  ],
+  "roughness": 0.465,
+  "metallic": 0.0,
+  "bump": 0.3,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Kerb": {
+  "mode": "uv",
+  "color": [
+   0.215,
+   0.1752,
+   0.1091
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 0.5,
+  "transmission": 0.0,
+  "tint": [
+   1.15,
+   1.12,
+   1.05
+  ],
+  "uv_scale": [
+   0.6667,
+   0.6667
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Asphalt": {
+  "mode": "uv",
+  "color": [
+   0.0505,
+   0.0521,
+   0.0522
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "tint": [
+   0.85,
+   0.85,
+   0.85
+  ],
+  "uv_scale": [
+   0.1667,
+   0.1667
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Road_Paint": {
+  "mode": "const",
+  "color": [
+   0.78,
+   0.78,
+   0.74
+  ],
+  "roughness": 0.55,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Concrete": {
+  "mode": "uv",
+  "color": [
+   0.1776,
+   0.1439,
+   0.0914
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 0.7,
+  "transmission": 0.0,
+  "tint": [
+   0.95,
+   0.92,
+   0.88
+  ],
+  "uv_scale": [
+   0.3333,
+   0.3333
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Soil": {
+  "mode": "uv",
+  "color": [
+   0.0804,
+   0.052,
+   0.0285
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "tint": [
+   0.35,
+   0.27,
+   0.2
+  ],
+  "uv_scale": [
+   1.25,
+   1.25
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "island_tree_02": {
+  "mode": "uv",
+  "color": [
+   0.0955,
+   0.0814,
+   0.0549
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "island_tree_02_leaves": {
+  "mode": "uv",
+  "color": [
+   0.0051,
+   0.0063,
+   0.0007
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "island_tree_02_branches": {
+  "mode": "uv",
+  "color": [
+   0.0254,
+   0.0186,
+   0.0126
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 0.5,
+  "transmission": 0.0,
+  "uv_scale": [
+   15.0,
+   3.4
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "island_tree_01": {
+  "mode": "uv",
+  "color": [
+   0.0987,
+   0.0869,
+   0.0646
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "island_tree_01_leaves": {
+  "mode": "uv",
+  "color": [
+   0.0051,
+   0.0063,
+   0.0007
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "island_tree_01_branches": {
+  "mode": "uv",
+  "color": [
+   0.0254,
+   0.0186,
+   0.0126
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 0.5,
+  "transmission": 0.0,
+  "uv_scale": [
+   15.0,
+   3.4
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Galvanised": {
+  "mode": "const",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "roughness": 0.33,
+  "metallic": 1.0,
+  "bump": 0.05,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Black_Powdercoat": {
+  "mode": "const",
+  "color": [
+   0.01,
+   0.01,
+   0.011
+  ],
+  "roughness": 0.38,
+  "metallic": 0.5,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Boundary_Wall": {
+  "mode": "const",
+  "color": [
+   0.62,
+   0.55,
+   0.45
+  ],
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "bump": 0.2,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Ribbed_Cladding": {
+  "mode": "const",
+  "color": [
+   0.62,
+   0.6,
+   0.55
+  ],
+  "roughness": 0.45,
+  "metallic": 0.6,
+  "bump": 0.5,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Window_Band": {
+  "mode": "const",
+  "color": [
+   0.03,
+   0.035,
+   0.04
+  ],
+  "roughness": 0.15,
+  "metallic": 0.3,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Window_Lit": {
+  "mode": "const",
+  "color": [
+   0.2,
+   0.15,
+   0.1
+  ],
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emissive": [
+   1.0,
+   0.72,
+   0.45
+  ],
+  "emissive_strength": 2.2,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Metal_Roof": {
+  "mode": "const",
+  "color": [
+   0.42,
+   0.43,
+   0.44
+  ],
+  "roughness": 0.4,
+  "metallic": 0.8,
+  "bump": 0.6,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Mulch": {
+  "mode": "const",
+  "color": [
+   0.1,
+   0.06,
+   0.035
+  ],
+  "roughness": 0.9,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "tree_small_02_trunk": {
+  "mode": "uv",
+  "color": [
+   0.1313,
+   0.0976,
+   0.073
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "tree_small_02_branches": {
+  "mode": "uv",
+  "color": [
+   0.1736,
+   0.1329,
+   0.1029
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   3.0,
+   0.6
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "tree_small_02_leaves": {
+  "mode": "uv",
+  "color": [
+   0.0116,
+   0.0171,
+   0.0023
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "shrub_02": {
+  "mode": "uv",
+  "color": [
+   0.1095,
+   0.0803,
+   0.0412
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "shrub_02.002": {
+  "mode": "uv",
+  "color": [
+   0.1095,
+   0.0803,
+   0.0412
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "shrub_02.001": {
+  "mode": "uv",
+  "color": [
+   0.1095,
+   0.0803,
+   0.0412
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "shrub_02.003": {
+  "mode": "uv",
+  "color": [
+   0.1095,
+   0.0803,
+   0.0412
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Turf_Artificial": {
+  "mode": "uv",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "bump": 0.55,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "baked": true,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Goal_White_Alu": {
+  "mode": "const",
+  "color": [
+   0.88,
+   0.88,
+   0.87
+  ],
+  "roughness": 0.22,
+  "metallic": 0.25,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Net_White": {
+  "mode": "uv",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "roughness": 0.7,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "masked": true,
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Kickboard": {
+  "mode": "const",
+  "color": [
+   0.012,
+   0.013,
+   0.014
+  ],
+  "roughness": 0.55,
+  "metallic": 0.1,
+  "bump": 0.1,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Chainlink_Black_PVC": {
+  "mode": "uv",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "roughness": 0.45,
+  "metallic": 0.2,
+  "transmission": 0.0,
+  "masked": true,
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Net_Black": {
+  "mode": "uv",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "roughness": 0.7,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "masked": true,
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Flood_LED_Glass": {
+  "mode": "const",
+  "color": [
+   0.9,
+   0.9,
+   0.9
+  ],
+  "roughness": 0.1,
+  "metallic": 0.0,
+  "emissive": [
+   0.93,
+   0.96,
+   1.0
+  ],
+  "emissive_strength": 90.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "LED_Warm": {
+  "mode": "const",
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "emissive": [
+   1.0,
+   0.66,
+   0.36
+  ],
+  "emissive_strength": 40.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "LED_Warm_Soft": {
+  "mode": "const",
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "emissive": [
+   1.0,
+   0.66,
+   0.36
+  ],
+  "emissive_strength": 8.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "LED_Neutral": {
+  "mode": "const",
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "emissive": [
+   1.0,
+   0.86,
+   0.7
+  ],
+  "emissive_strength": 18.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "football": {
+  "mode": "uv",
+  "color": [
+   0.2125,
+   0.1651,
+   0.101
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Plaster_Beige": {
+  "mode": "uv",
+  "color": [
+   0.3401,
+   0.236,
+   0.1409
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 0.6,
+  "transmission": 0.0,
+  "tint": [
+   1.0,
+   0.9,
+   0.75
+  ],
+  "uv_scale": [
+   0.5,
+   0.5
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Charcoal_Cladding": {
+  "mode": "const",
+  "color": [
+   0.016,
+   0.017,
+   0.019
+  ],
+  "roughness": 0.42,
+  "metallic": 0.25,
+  "bump": 0.15,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Roof_Membrane": {
+  "mode": "uv",
+  "color": [
+   0.1159,
+   0.0939,
+   0.0603
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "tint": [
+   0.62,
+   0.6,
+   0.58
+  ],
+  "uv_scale": [
+   0.25,
+   0.25
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Door_Walnut": {
+  "mode": "uv",
+  "color": [
+   0.0334,
+   0.0047,
+   0.0011
+  ],
+  "roughness": 0.32,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "tint": [
+   0.7,
+   0.48,
+   0.34
+  ],
+  "uv_scale": [
+   0.625,
+   0.625
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal"
+  ]
+ },
+ "Stainless": {
+  "mode": "const",
+  "color": [
+   0.75,
+   0.75,
+   0.76
+  ],
+  "roughness": 0.18,
+  "metallic": 1.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Sign_reg": {
+  "mode": "uv",
+  "color": [
+   0.0117,
+   0.0117,
+   0.0123
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Sign_locker": {
+  "mode": "uv",
+  "color": [
+   0.0157,
+   0.0157,
+   0.0164
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Sign_rest": {
+  "mode": "uv",
+  "color": [
+   0.0156,
+   0.0156,
+   0.0164
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Cafe_Green_Cladding": {
+  "mode": "const",
+  "color": [
+   0.012,
+   0.06,
+   0.034
+  ],
+  "roughness": 0.4,
+  "metallic": 0.3,
+  "bump": 0.1,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Sign_cafe": {
+  "mode": "uv",
+  "color": [
+   0.0058,
+   0.0426,
+   0.0219
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Sign_office": {
+  "mode": "uv",
+  "color": [
+   0.0119,
+   0.0119,
+   0.0125
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Sign_room1": {
+  "mode": "uv",
+  "color": [
+   0.0112,
+   0.0112,
+   0.0119
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Sign_room2": {
+  "mode": "uv",
+  "color": [
+   0.0115,
+   0.0115,
+   0.0122
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Sign_room3": {
+  "mode": "uv",
+  "color": [
+   0.0117,
+   0.0117,
+   0.0123
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Sign_room4": {
+  "mode": "uv",
+  "color": [
+   0.0117,
+   0.0117,
+   0.0124
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Sign_room5": {
+  "mode": "uv",
+  "color": [
+   0.0117,
+   0.0117,
+   0.0123
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "exterior_aircon_unit_01": {
+  "mode": "uv",
+  "color": [
+   0.076,
+   0.071,
+   0.0626
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "exterior_aircon_unit_02": {
+  "mode": "uv",
+  "color": [
+   0.0431,
+   0.0431,
+   0.0431
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "Water_Tank": {
+  "mode": "const",
+  "color": [
+   0.78,
+   0.78,
+   0.76
+  ],
+  "roughness": 0.45,
+  "metallic": 0.0,
+  "bump": 0.1,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Sign_logo": {
+  "mode": "uv",
+  "color": [
+   0.0203,
+   0.0206,
+   0.0215
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base"
+  ]
+ },
+ "Oak_Slats": {
+  "mode": "uv",
+  "color": [
+   0.1607,
+   0.0769,
+   0.0303
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "tint": [
+   1.0,
+   0.7,
+   0.46
+  ],
+  "uv_scale": [
+   0.7143,
+   0.7143
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Cafe_Green_Tiles": {
+  "mode": "procedural",
+  "color": [
+   0.02,
+   0.135,
+   0.075
+  ],
+  "roughness": 0.415,
+  "metallic": 0.0,
+  "bump": 0.6,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Walnut_Frame": {
+  "mode": "uv",
+  "color": [
+   0.0623,
+   0.0261,
+   0.0102
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "tint": [
+   1.15,
+   0.88,
+   0.68
+  ],
+  "uv_scale": [
+   1.1111,
+   1.1111
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Glass_Clear": {
+  "mode": "glass",
+  "color": [
+   0.92,
+   0.97,
+   0.96
+  ],
+  "roughness": 0.0,
+  "ior": 1.52,
+  "metallic": 0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Porcelain_White": {
+  "mode": "procedural",
+  "color": [
+   0.8,
+   0.79,
+   0.76
+  ],
+  "roughness": 0.435,
+  "metallic": 0.0,
+  "bump": 0.25,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Ceiling_White": {
+  "mode": "const",
+  "color": [
+   0.8,
+   0.78,
+   0.74
+  ],
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Cafe_Green_Wall": {
+  "mode": "const",
+  "color": [
+   0.018,
+   0.075,
+   0.04
+  ],
+  "roughness": 0.55,
+  "metallic": 0.0,
+  "bump": 0.1,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Cream_Paint": {
+  "mode": "const",
+  "color": [
+   0.74,
+   0.66,
+   0.52
+  ],
+  "roughness": 0.75,
+  "metallic": 0.0,
+  "bump": 0.08,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Menu_Board": {
+  "mode": "const",
+  "color": [
+   0.02,
+   0.02,
+   0.02
+  ],
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Espresso_Cream": {
+  "mode": "const",
+  "color": [
+   0.8,
+   0.76,
+   0.66
+  ],
+  "roughness": 0.22,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Chrome": {
+  "mode": "const",
+  "color": [
+   0.9,
+   0.9,
+   0.9
+  ],
+  "roughness": 0.06,
+  "metallic": 1.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "White_Pot": {
+  "mode": "const",
+  "color": [
+   0.8,
+   0.79,
+   0.76
+  ],
+  "roughness": 0.35,
+  "metallic": 0.0,
+  "bump": 0.15,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "carrot_cake": {
+  "mode": "uv",
+  "color": [
+   0.2143,
+   0.1095,
+   0.0509
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "croissant": {
+  "mode": "uv",
+  "color": [
+   0.3946,
+   0.1551,
+   0.0363
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1,
+   1
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "CoffeeCart_01_mugs": {
+  "mode": "const",
+  "color": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "roughness": 0.155,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "tea_set_01": {
+  "mode": "uv",
+  "color": [
+   0.6324,
+   0.5522,
+   0.4486
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "jug_01": {
+  "mode": "uv",
+  "color": [
+   0.8976,
+   0.8957,
+   0.7738
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "potted_plant_01_pot": {
+  "mode": "uv",
+  "color": [
+   0.0953,
+   0.0227,
+   0.0069
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "potted_plant_01_leaves": {
+  "mode": "uv",
+  "color": [
+   0.0098,
+   0.0152,
+   0.0027
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "calathea_orbifolia_01": {
+  "mode": "uv",
+  "color": [
+   0.0734,
+   0.0971,
+   0.027
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Brass": {
+  "mode": "const",
+  "color": [
+   0.83,
+   0.62,
+   0.3
+  ],
+  "roughness": 0.22,
+  "metallic": 1.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Pendant_Globe": {
+  "mode": "const",
+  "color": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emissive": [
+   1.0,
+   0.66,
+   0.36
+  ],
+  "emissive_strength": 14.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Rope_Beige": {
+  "mode": "const",
+  "color": [
+   0.55,
+   0.44,
+   0.3
+  ],
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "bump": 0.4,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "Glass_Office": {
+  "mode": "glass",
+  "color": [
+   0.86,
+   0.93,
+   0.92
+  ],
+  "roughness": 0.0,
+  "ior": 1.52,
+  "metallic": 0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "metal_office_desk": {
+  "mode": "uv",
+  "color": [
+   0.1157,
+   0.116,
+   0.1229
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "classic_laptop": {
+  "mode": "uv",
+  "color": [
+   0.2695,
+   0.2717,
+   0.2345
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "classic_laptop_screen": {
+  "mode": "const",
+  "color": [
+   0.0188,
+   0.0188,
+   0.0188
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "transmission": 0.0,
+  "alpha_tex": false,
+  "exported_maps": []
+ },
+ "modern_arm_chair_01_legs": {
+  "mode": "uv",
+  "color": [
+   0.0366,
+   0.0106,
+   0.0036
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "modern_arm_chair_01_pillow": {
+  "mode": "uv",
+  "color": [
+   0.0005,
+   0.0005,
+   0.0004
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "modern_wooden_cabinet": {
+  "mode": "uv",
+  "color": [
+   0.0478,
+   0.0234,
+   0.0097
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "pachira_aquatica_01_leaves.001": {
+  "mode": "uv",
+  "color": [
+   0.0054,
+   0.0132,
+   0.0013
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "pachira_aquatica_01_bark.001": {
+  "mode": "uv",
+  "color": [
+   0.0071,
+   0.0083,
+   0.0013
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "fern_02.001": {
+  "mode": "uv",
+  "color": [
+   0.0935,
+   0.121,
+   0.0233
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "fern_02.002": {
+  "mode": "uv",
+  "color": [
+   0.0935,
+   0.121,
+   0.0233
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "pachira_aquatica_01_leaves": {
+  "mode": "uv",
+  "color": [
+   0.0054,
+   0.0132,
+   0.0013
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "foliage": true,
+  "alpha_tex": true,
+  "exported_maps": [
+   "alpha",
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "pachira_aquatica_01_bark": {
+  "mode": "uv",
+  "color": [
+   0.0071,
+   0.0083,
+   0.0013
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Deck_Wood": {
+  "mode": "uv",
+  "color": [
+   0.0996,
+   0.0494,
+   0.0211
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "tint": [
+   0.62,
+   0.45,
+   0.32
+  ],
+  "uv_scale": [
+   0.5556,
+   0.5556
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "coffee_table_round_01": {
+  "mode": "uv",
+  "color": [
+   0.1429,
+   0.1505,
+   0.1727
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "outdoor_table_chair_set_01_table": {
+  "mode": "uv",
+  "color": [
+   0.067,
+   0.0183,
+   0.0068
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "outdoor_table_chair_set_01_chair": {
+  "mode": "uv",
+  "color": [
+   0.0677,
+   0.0157,
+   0.005
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "normal_strength": 1.0,
+  "transmission": 0.0,
+  "uv_scale": [
+   1.0,
+   1.0
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "metal",
+   "normal",
+   "rough"
+  ]
+ },
+ "Plaster_White": {
+  "mode": "uv",
+  "color": [
+   0.2837,
+   0.1929,
+   0.1069
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 0.6,
+  "transmission": 0.0,
+  "tint": [
+   1.25,
+   1.22,
+   1.16
+  ],
+  "uv_scale": [
+   0.3333,
+   0.3333
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Plaster_Rough": {
+  "mode": "uv",
+  "color": [
+   0.227,
+   0.1455,
+   0.0737
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 0.8,
+  "transmission": 0.0,
+  "tint": [
+   1.0,
+   0.92,
+   0.8
+  ],
+  "uv_scale": [
+   0.4,
+   0.4
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ },
+ "Plaster_Grey": {
+  "mode": "uv",
+  "color": [
+   0.2383,
+   0.166,
+   0.0967
+  ],
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "rough_op": [
+   "MULTIPLY",
+   1.0
+  ],
+  "normal_strength": 0.6,
+  "transmission": 0.0,
+  "tint": [
+   1.05,
+   1.05,
+   1.05
+  ],
+  "uv_scale": [
+   0.3333,
+   0.3333
+  ],
+  "alpha_tex": false,
+  "exported_maps": [
+   "base",
+   "normal",
+   "rough"
+  ]
+ }
+}

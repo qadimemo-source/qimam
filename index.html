@@ -1,1 +1,66 @@
-<!doctype html><meta charset="utf-8"><title>ملعب قمم</title><p>...</p>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ملعب قمم · جولة ثلاثية الأبعاد</title>
+<meta name="description" content="ملعب قمم — جولة ثلاثية الأبعاد في الملعب والمبنى والكافيه والجلسات الخارجية.">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="preload" href="fonts/IBMPlexSansArabic-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/IBMPlexSansArabic-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body class="m-orbit">
+<canvas id="c" tabindex="0" aria-label="المشهد ثلاثي الأبعاد"></canvas>
+
+<div id="loader">
+  <div class="ld">
+    <div class="ld-mark">قمم</div>
+    <h1>ملعب قمم</h1>
+    <p class="ld-sub">جولة ثلاثية الأبعاد</p>
+    <div class="ld-bar"><i id="ldFill"></i></div>
+    <p class="ld-num"><span id="ldTxt">جارٍ التحميل</span><span id="ldMb" dir="ltr"></span></p>
+  </div>
+</div>
+
+<header id="brand"><b>قمم</b><span>ملعب قمم</span></header>
+
+<nav id="dock" aria-label="القائمة">
+  <div class="tabs" id="tabs">
+    <button data-m="orbit" class="on">استكشف</button>
+    <button data-m="walk">تمشّى</button>
+    <button data-m="views">اللقطات</button>
+    <button data-m="gallery">صور</button>
+  </div>
+</nav>
+
+<div id="tools">
+  <div class="seg" id="tod" role="group" aria-label="الإضاءة">
+    <button data-t="dusk" class="on">مساء</button><button data-t="day">نهار</button>
+  </div>
+  <button id="fsBtn" class="chip">ملء الشاشة</button>
+</div>
+
+<section id="views" class="sheet" aria-label="اللقطات">
+  <header><h2>اللقطات</h2><span class="n">٢٤ لقطة</span><button class="x" data-close aria-label="إغلاق">×</button></header>
+  <ol id="viewList"></ol>
+</section>
+
+<div id="now"></div>
+<div id="help"></div>
+<div id="joy" aria-hidden="true"><i id="joyKnob"></i></div>
+
+<section id="gallery" aria-label="صور واقعية">
+  <figure><img id="galImg" alt=""><figcaption><span id="galCap"></span><span id="galN" dir="ltr"></span></figcaption></figure>
+  <button class="g g-prev" aria-label="السابقة">›</button>
+  <button class="g g-next" aria-label="التالية">‹</button>
+  <button class="x" data-close aria-label="إغلاق">×</button>
+</section>
+
+<div id="dbg" hidden></div>
+<noscript><p class="nojs">هذه الصفحة تحتاج تفعيل جافاسكربت.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

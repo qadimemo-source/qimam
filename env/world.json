@@ -1,0 +1,11 @@
+{
+ "name": "World_Dusk",
+ "strength": 0.5,
+ "hdri": "scene_world.hdr",
+ "hdri_name": "qwantani_dusk_2_puresky_4k.hdr",
+ "size": [
+  4096,
+  2048
+ ],
+ "rotation_z_deg": 140.0
+}
