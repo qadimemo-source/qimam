@@ -23,7 +23,7 @@ if (TOUCH) document.body.classList.add('touch');
 if (DEBUG) document.getElementById('dbg').hidden = false;
 
 // byte sizes of the streamed files (used when the server sends no Content-Length)
-const SIZE = { 'model/qimam.glb': 14300600, 'env/dusk_2k.hdr': 4555974, 'env/day_2k.hdr': 5451493 };
+const SIZE = { 'model/qimam.glb': 13715596, 'env/dusk_2k.hdr': 4555974, 'env/day_2k.hdr': 5451493 };
 
 // ---------- look (tuned against site/renders) ----------
 const LOOK = {
