@@ -23,7 +23,7 @@ if (TOUCH) document.body.classList.add('touch');
 if (DEBUG) document.getElementById('dbg').hidden = false;
 
 // byte sizes of the streamed files (used when the server sends no Content-Length)
-const SIZE = { 'model/qimam.glb': 14185772, 'env/dusk_2k.hdr': 4555974, 'env/day_2k.hdr': 5451493 };
+const SIZE = { 'model/qimam.glb': 14300600, 'env/dusk_2k.hdr': 4555974, 'env/day_2k.hdr': 5451493 };
 
 // ---------- look (tuned against site/renders) ----------
 const LOOK = {
@@ -35,13 +35,14 @@ const LOOK = {
 const LUM = 1 / (4 * Math.PI);                    // Blender W → three candela (scene-linear match, see report)
 const FLOOD_K = 1.0, POOL_K = 1.0;
 // emissive strengths: Blender values bloom far too hard in a 8-bit browser frame → rescaled
-const EMIS = { Flood_LED_Glass: 14, LED_Warm: 6, LED_Warm_Soft: 2.2, LED_Neutral: 4, Pendant_Globe: 5, Window_Lit: 1.4 };
-const EMIS_DAY = { Window_Lit: 0.25 };
+const EMIS = { Flood_LED_Glass: 14, LED_Warm: 6, LED_Warm_Soft: 2.2, LED_Neutral: 4, Pendant_Globe: 5, Window_Lit: 1.4,
+  Letter_Face_Lit: 2.4, Bollard_LED: 4, Menu_Box_1: 1.1, Menu_Box_2: 1.1, Menu_Box_3: 1.1, Plate_Room5: 0.8, Plate_Room6: 0.8 };
+const EMIS_DAY = { Window_Lit: 0.25, Letter_Face_Lit: 0.35, Menu_Box_1: 0.5, Menu_Box_2: 0.5, Menu_Box_3: 0.5 };
 // alpha-test (masked) materials: BLEND in the GLB, but they are cut-outs
 const MASKED = /shrub|leaves|fern|Chainlink|^Net_|calathea/i;
-const NO_SHADOW_CAST = /^(Dry_Ground|Turf_Artificial|Asphalt|Porcelain_60x120|Road_Paint|Concrete|Soil|Mulch|Kerb|Deck_Wood|Porcelain_White|Glass_|Window_Lit|LED_|Flood_LED|Pendant)/;
-const GROUND = /^(Dry_Ground|Turf_Artificial|Asphalt|Porcelain_60x120|Road_Paint|Concrete|Soil|Mulch|Kerb|Deck_Wood|Porcelain_White)$/;
-const WALLS = /^(Plaster_|Boundary_Wall|Ribbed_Cladding|Door_Walnut|Oak_Slats|Glass_Clear|Glass_Office|Chainlink_Black_PVC|Kickboard|Cafe_Green_Tiles|Cafe_Green_Wall|Cream_Paint|Walnut_Frame|Window_Band|Charcoal_Cladding|Water_Tank|Menu_Board)/;
+const NO_SHADOW_CAST = /^(Dry_Ground|Turf_Artificial|Asphalt|Porcelain_60x120|Road_Paint|Concrete|Soil|Mulch|Kerb|Deck_Wood|Porcelain_White|Interlock_Pavers|Gravel_Light|Glass_|Window_Lit|LED_|Flood_LED|Pendant|Letter_Face)/;
+const GROUND = /^(Dry_Ground|Turf_Artificial|Asphalt|Porcelain_60x120|Road_Paint|Concrete|Soil|Mulch|Kerb|Deck_Wood|Porcelain_White|Interlock_Pavers)$/;
+const WALLS = /^(Plaster_|Boundary_Wall|Ribbed_Cladding|Door_Walnut|Oak_Slats|Glass_Clear|Glass_Office|Chainlink_Black_PVC|Kickboard|Cafe_Green_Tiles|Cafe_Green_Wall|Cream_Paint|Walnut_Frame|Window_Band|Charcoal_Cladding|Water_Tank|Menu_Board|Qumm_Teal|Wood_Column_Clad|Bronze_Metal|Split_Face_Block)/;
 
 // his .blend renders with «AgX - Punchy» (+0.35 EV): three's AgX + the same CDL look (power 1.35, sat 1.4 in AgX log space)
 {
@@ -190,8 +191,8 @@ function prepModel(root) {
 function tuneMaterial(m, n) {
   if (n === 'Turf_Artificial') { m.roughness = 0.8; m.envMapIntensity = 1.0; }
   // under the canopy / pergola the sky is mostly hidden (no large-scale occlusion in the browser) → less sky light
-  if (/^(Oak_Slats|Deck_Wood|modern_arm_chair|outdoor_table_chair|coffee_table|Porcelain_60x120|Door_Walnut)/.test(n)) m.envMapIntensity = 0.5;
-  if (/^Plaster_|Cream_Paint|Boundary_Wall/.test(n)) { m.roughness = Math.max(m.roughness, 0.85); }
+  if (/^(Oak_Slats|Deck_Wood|modern_arm_chair|outdoor_table_chair|coffee_table|Porcelain_60x120|Door_Walnut|Wood_Soffit|Wood_Column)/.test(n)) m.envMapIntensity = 0.5;
+  if (/^Plaster_|Cream_Paint|Boundary_Wall|Qumm_Teal/.test(n)) { m.roughness = Math.max(m.roughness, 0.85); }
   if (n === 'Asphalt' || n === 'Dry_Ground') { m.roughness = Math.max(m.roughness, 0.9); }
   if (/^Net_|Chainlink/.test(n)) { m.envMapIntensity = 0.6; }
   if (n === 'Road_Paint') Object.assign(m, { polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -4 });
@@ -517,7 +518,7 @@ function interacted() {
 
 // ---------- gallery ----------
 let galI = 0;
-const renderSrc = (v, thumb) => `renders/${thumb ? 'thumbs/' : ''}${encodeURIComponent(v.id)}.jpg`;
+const renderSrc = (v, thumb) => `renders/${thumb ? 'thumbs/' : ''}${v.id.split('_')[0]}.jpg`;   // ASCII names (web upload safe)
 function openGallery(i) {
   closeViews();
   galI = (i + VIEWS.length) % VIEWS.length;
@@ -734,7 +735,7 @@ function frame(now) {
     applyNight(1); shadowLight.intensity = LOOK.dusk.shadow.int; todAnim = null;
 
     // first pose: the aerial (04) from further out, then a slow cinematic push-in + orbit
-    const ai = Math.max(0, VIEWS.findIndex(v => /^04_/.test(v.id)));
+    const ai = Math.max(0, VIEWS.findIndex(v => /جوي_عام/.test(v.id)), VIEWS.findIndex(v => /^04_/.test(v.id)) * 0);
     const vq = Q.get('view');
     const startI = vq != null ? (/^\d+$/.test(vq) ? +vq - 1 : VIEWS.findIndex(v => v.id.startsWith(vq))) : ai;
     goView(startI >= 0 ? startI : ai, true);
