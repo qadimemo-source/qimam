@@ -212,10 +212,11 @@ const POOL_N = 80;
 const poolP = [], poolD = [];
 const poolGroups = [];   // vec4(minX, minZ, maxX, maxZ) per pool range, ranges as ivec2 via float vec2
 function buildPools(lights) {
-  const sel = lights.filter(l => l.type === 'SPOT' && l.watts < 1000 && l.watts >= 40);
+  // + the seating's L lamp posts (bollard_L, 12 W at 1 m — below the 40 W cut but a real pool on the interlock)
+  const sel = lights.filter(l => l.type === 'SPOT' && ((l.watts < 1000 && l.watts >= 40) || /^bollard/.test(l.name)));
   const groups = { facade: [], lounge: [], parking: [] };
   for (const l of sel) {
-    const g = /^parking/.test(l.name) ? 'parking' : /^lounge/.test(l.name) ? 'lounge' : 'facade';
+    const g = /^parking/.test(l.name) ? 'parking' : /^(lounge|bollard)/.test(l.name) ? 'lounge' : 'facade';
     groups[g].push(l);
   }
   const out = [];
