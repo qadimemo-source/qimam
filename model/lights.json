@@ -1,5 +1,166 @@
 [
 {
+"name": "bollard_L",
+"type": "SPOT",
+"pos": [
+-22.85,
+1.03,
+-37.775
+],
+"dir": [
+0.0,
+-0.9417,
+0.3363
+],
+"color": [
+1.0,
+0.66,
+0.36
+],
+"watts": 12.0,
+"collection": "Lights",
+"spot_deg": 120.0,
+"blend": 0.6
+},
+{
+"name": "bollard_L.001",
+"type": "SPOT",
+"pos": [
+-16.85,
+1.06,
+-37.775
+],
+"dir": [
+0.0,
+-0.9417,
+0.3363
+],
+"color": [
+1.0,
+0.66,
+0.36
+],
+"watts": 12.0,
+"collection": "Lights",
+"spot_deg": 120.0,
+"blend": 0.6
+},
+{
+"name": "bollard_L.002",
+"type": "SPOT",
+"pos": [
+-10.85,
+1.06,
+-37.775
+],
+"dir": [
+0.0,
+-0.9417,
+0.3363
+],
+"color": [
+1.0,
+0.66,
+0.36
+],
+"watts": 12.0,
+"collection": "Lights",
+"spot_deg": 120.0,
+"blend": 0.6
+},
+{
+"name": "bollard_L.003",
+"type": "SPOT",
+"pos": [
+-4.85,
+1.06,
+-37.775
+],
+"dir": [
+0.0,
+-0.9417,
+0.3363
+],
+"color": [
+1.0,
+0.66,
+0.36
+],
+"watts": 12.0,
+"collection": "Lights",
+"spot_deg": 120.0,
+"blend": 0.6
+},
+{
+"name": "bollard_L.004",
+"type": "SPOT",
+"pos": [
+1.15,
+1.06,
+-37.775
+],
+"dir": [
+0.0,
+-0.9417,
+0.3363
+],
+"color": [
+1.0,
+0.66,
+0.36
+],
+"watts": 12.0,
+"collection": "Lights",
+"spot_deg": 120.0,
+"blend": 0.6
+},
+{
+"name": "bollard_L.005",
+"type": "SPOT",
+"pos": [
+7.15,
+1.06,
+-37.775
+],
+"dir": [
+0.0,
+-0.9417,
+0.3363
+],
+"color": [
+1.0,
+0.66,
+0.36
+],
+"watts": 12.0,
+"collection": "Lights",
+"spot_deg": 120.0,
+"blend": 0.6
+},
+{
+"name": "bollard_L.006",
+"type": "SPOT",
+"pos": [
+13.15,
+1.06,
+-37.775
+],
+"dir": [
+0.0,
+-0.9417,
+0.3363
+],
+"color": [
+1.0,
+0.66,
+0.36
+],
+"watts": 12.0,
+"collection": "Lights",
+"spot_deg": 120.0,
+"blend": 0.6
+},
+{
 "name": "cafe_down",
 "type": "SPOT",
 "pos": [
@@ -762,7 +923,7 @@
 "name": "lounge_down.004",
 "type": "SPOT",
 "pos": [
-7.125,
+6.525,
 2.85,
 -36.35
 ],
