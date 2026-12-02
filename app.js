@@ -36,13 +36,13 @@ const LUM = 1 / (4 * Math.PI);                    // Blender W → three candela
 const FLOOD_K = 1.0, POOL_K = 1.0;
 // emissive strengths: Blender values bloom far too hard in a 8-bit browser frame → rescaled
 const EMIS = { Flood_LED_Glass: 14, LED_Warm: 6, LED_Warm_Soft: 2.2, LED_Neutral: 4, Pendant_Globe: 5, Window_Lit: 1.4,
-  Letter_Face_Lit: 2.4, Bollard_LED: 4, Menu_Box_1: 1.1, Menu_Box_2: 1.1, Menu_Box_3: 1.1, Plate_Room5: 0.8, Plate_Room6: 0.8 };
-const EMIS_DAY = { Window_Lit: 0.25, Letter_Face_Lit: 0.35, Menu_Box_1: 0.5, Menu_Box_2: 0.5, Menu_Box_3: 0.5 };
+  Letter_Face_Lit: 2.4, Bollard_LED: 4, Menu_Box_1: 1.1, Menu_Box_2: 1.1, Menu_Box_3: 1.1, Menu_Acrylic: 1.1, Letter_Halo: 1.0, Plate_Room5: 0.8, Plate_Room6: 0.8 };
+const EMIS_DAY = { Window_Lit: 0.25, Letter_Face_Lit: 0.35, Menu_Box_1: 0.5, Menu_Box_2: 0.5, Menu_Box_3: 0.5, Menu_Acrylic: 0.5 };
 // alpha-test (masked) materials: BLEND in the GLB, but they are cut-outs
 const MASKED = /shrub|leaves|fern|Chainlink|^Net_|calathea/i;
-const NO_SHADOW_CAST = /^(Dry_Ground|Turf_Artificial|Asphalt|Porcelain_60x120|Road_Paint|Concrete|Soil|Mulch|Kerb|Deck_Wood|Porcelain_White|Interlock_Pavers|Gravel_Light|Glass_|Window_Lit|LED_|Flood_LED|Pendant|Letter_Face)/;
+const NO_SHADOW_CAST = /^(Dry_Ground|Turf_Artificial|Asphalt|Porcelain_60x120|Road_Paint|Concrete|Soil|Mulch|Kerb|Deck_Wood|Porcelain_White|Interlock_Pavers|Gravel_Light|Glass_|Window_Lit|LED_|Flood_LED|Pendant|Letter_Face|Letter_Halo)/;
 const GROUND = /^(Dry_Ground|Turf_Artificial|Asphalt|Porcelain_60x120|Road_Paint|Concrete|Soil|Mulch|Kerb|Deck_Wood|Porcelain_White|Interlock_Pavers)$/;
-const WALLS = /^(Plaster_|Boundary_Wall|Ribbed_Cladding|Door_Walnut|Oak_Slats|Glass_Clear|Glass_Office|Chainlink_Black_PVC|Kickboard|Cafe_Green_Tiles|Cafe_Green_Wall|Cream_Paint|Walnut_Frame|Window_Band|Charcoal_Cladding|Water_Tank|Menu_Board|Qumm_Teal|Wood_Column_Clad|Bronze_Metal|Split_Face_Block)/;
+const WALLS = /^(Plaster_|Boundary_Wall|Ribbed_Cladding|Door_Walnut|Oak_Slats|Glass_Clear|Glass_Office|Chainlink_Black_PVC|Kickboard|Cafe_Green_Tiles|Cafe_Green_Wall|Cream_Paint|Walnut_Frame|Window_Band|Charcoal_Cladding|Water_Tank|Menu_Board|Qumm_Teal|OffWhite_Wall|Wood_Column_Clad|Bronze_Metal|Split_Face_Block)/;
 
 // his .blend renders with «AgX - Punchy» (+0.35 EV): three's AgX + the same CDL look (power 1.35, sat 1.4 in AgX log space)
 {
